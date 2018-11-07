@@ -8,3 +8,8 @@ We have implemented the real time tracker which is introduced in [IOU tracker pa
 
  ![iou](https://github.com/Eximius-Design/object-tracking/blob/master/images/Capture.PNG)
 
+output 👍 
+[output video](https://github.com/Eximius-Design/object-tracking/blob/master/images/outputvideo.mp4)
+
+
+
